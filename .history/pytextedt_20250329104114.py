@@ -1,0 +1,27 @@
+from tkinter import *
+import tkinter.filedialog as fd 
+import tkinter.messagebox as mb
+
+from PIL import Image, ImageTk
+import os
+
+root = Tk()
+root.title("New - PyEditor")
+root.geometry('800x500')
+root.resizeable(0,0)
+
+root.columnconfigure(0, weight=1)
+root.configure(0, weight=1)
+
+icon = ImageTk.photoImage(Image.open('Notepad.png'))
+root.iconphoto(False, icon)
+
+
+def open_file():
+    file = fd.askopenfilenmae(defaulttextextension='.txt',filetypes=[('All Files','*.*'), ("Text File", "*,txt*")])
+    if file! = '':
+        root.title(f"{os.path.basename{file}}")
+        text_area.delete
+
+root.update()
+root.mainloop()

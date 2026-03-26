@@ -1,0 +1,10 @@
+from tkinter import *
+import tkinter.filedialog as fd 
+import tkinter.messagebox as mb
+
+from PIL import Image, ImageTk
+import os
+
+root = Tk()
+root.title("New - PyEditor")
+root.geometry('800x500')
